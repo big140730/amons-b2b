@@ -79,13 +79,14 @@ nav .navcta{color:var(--brown);font-weight:600;opacity:1}
 .gallery figcaption{padding:10px 12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
 .gallery figcaption b{color:var(--ink);font-weight:600}
 /* tables */
-.tablewrap{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:4px;background:#fff}
-table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+.tablewrap{overflow-x:auto;max-width:100%;margin-top:28px;border:1px solid var(--line);border-radius:4px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:440px}
 th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
 th{background:var(--cotton);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brown-d);font-weight:700}
 tr:last-child td{border-bottom:0}
 td.num,th.num{text-align:right}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.two>*{min-width:0}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
 .note{font-size:13.5px;color:var(--muted);margin-top:14px}
 /* terms */
